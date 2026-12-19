@@ -1,0 +1,2 @@
+@if (TempData["Success"] is string success) { <div class="notice success" role="status"><svg class="icon" aria-hidden="true"><use href="@(Url.Content("~/images/icons.svg"))#check"></use></svg><span>@success</span></div> }
+@if (TempData["Error"] is string error) { <div class="notice error" role="alert"><svg class="icon" aria-hidden="true"><use href="@(Url.Content("~/images/icons.svg"))#alert"></use></svg><span>@error</span></div> }

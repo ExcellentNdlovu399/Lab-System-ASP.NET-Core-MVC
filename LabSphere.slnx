@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="LabSphere.API/LabSphere.API.csproj" />
+    <Project Path="LabSphere.Application/LabSphere.Application.csproj" />
+    <Project Path="LabSphere.Domain/LabSphere.Domain.csproj" />
+    <Project Path="LabSphere.Infrastructure/LabSphere.Infrastructure.csproj" />
+    <Project Path="LabSphere.Web/LabSphere.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="LabSphere.IntegrationTests/LabSphere.IntegrationTests.csproj" />
+    <Project Path="LabSphere.UnitTests/LabSphere.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,5 @@
+# AI release verification
+
+Passed: JSON and XML parsing (including all project files and SVG), seven project-reference paths, JavaScript syntax, representative static HTML browser preview at 1600/768/390 px with no horizontal overflow, evidence selector and character counter interaction, theme switching, no preview JavaScript errors. Preview screenshots contain illustrative data only; CSS and JS from this release were used. No Razor rendering or controller execution was performed. The local browser environment blocked a loopback HTTP preview, so static HTML was loaded in Chromium with embedded copies of the release assets instead.
+
+Not run: NuGet restore, C# and Razor compilation, xUnit tests, EF migration generation/application, real Ollama/Gemini/OpenAI/PubChem calls, live PDF extraction, SQL permission or end-to-end tests. No .NET SDK/SQL Server/Ollama installed here. The added integration test source covers the conversation model and fake HTTP provider responses; run locally. Follow AI-SETUP.md before using real records.
