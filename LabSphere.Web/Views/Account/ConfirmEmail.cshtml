@@ -1,0 +1,3 @@
+@model ConfirmModel
+@{ ViewData["Title"]="Confirm your email"; Layout="_AuthLayout"; }
+<div class="auth-heading"><span class="kicker">YOUR LABSPHERE ACCOUNT</span><h1>Confirm your email</h1><p>Complete this step to activate your LabSphere account.</p></div><form asp-action="ConfirmEmail" method="post" class="form-stack"><div asp-validation-summary="ModelOnly" class="validation" role="alert"></div><input asp-for="UserId" type="hidden"/><input asp-for="Token" type="hidden"/><button type="submit" class="btn primary full large">Confirm email <svg class="icon" aria-hidden="true"><use href="@(Url.Content("~/images/icons.svg"))#arrow"></use></svg></button></form><p class="auth-link"><a asp-action="Resend">Request a new link</a></p>

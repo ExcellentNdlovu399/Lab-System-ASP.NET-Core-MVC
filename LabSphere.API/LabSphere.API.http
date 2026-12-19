@@ -1,0 +1,3 @@
+@LabSphere_API_HostAddress = https://localhost:7189
+GET {{LabSphere_API_HostAddress}}/health
+Accept: application/json

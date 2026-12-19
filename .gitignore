@@ -1,7 +1,36 @@
-bin/
-obj/
+# Visual Studio and IDE
 .vs/
+.vscode/
 *.user
 *.suo
-appsettings.Development.json
-wwwroot/uploads/
+
+# Build outputs
+**/bin/
+**/obj/
+**/TestResults/
+
+# Secrets and credentials
+**/secrets.json
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.pubxml.user
+appsettings.Local.json
+appsettings.*.local.json
+
+# Databases and backups
+*.mdf
+*.ldf
+*.bak
+
+# Private application data
+**/DevMail/
+**/App_Data/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
