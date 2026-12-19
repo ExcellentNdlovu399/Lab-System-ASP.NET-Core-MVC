@@ -217,7 +217,7 @@ Review [4.2 verification evidence](docs/TEST-EVIDENCE-4.2.md) and the [acceptanc
 
 | Verification | Result |
 
-|---|---|
+|-|-|
 
 | Application build | Passed |
 
