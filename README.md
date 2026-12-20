@@ -2,7 +2,7 @@
   <img src="LabSphere.Web/wwwroot/images/brand.svg" width="90" alt="LabSphere logo" />
 
 <h1>LabSphere</h1>
-  <p><strong>Intelligent Laboratory \\\&amp; Research Management Platform</strong></p>
+  <p><strong>Intelligent Laboratory &amp; Research Management Platform</strong></p>
   <p>ASP.NET Core MVC · C# · .NET 10 · Entity Framework Core · SQL Server · AI</p>
 
 <a href="#features">Features</a> ·
